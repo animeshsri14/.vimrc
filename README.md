@@ -1,4 +1,4 @@
-# My Vim Configuration (CP-Optimized)
+# My Vim Configuration (CP)
 
 A minimalist and efficient `.vimrc` designed for Competitive Programming and C/C++ development.
 
@@ -9,7 +9,7 @@ A minimalist and efficient `.vimrc` designed for Competitive Programming and C/C
 * **Clipboard Sync:** Uses the system clipboard (`+`) by default.
 * **Fast Escaping:** Use `jk` in insert mode to return to normal mode.
 
-## ⌨️ Custom Shortcuts
+## Custom Shortcuts
 
 | Key | Action |
 |-----|--------|
@@ -19,7 +19,7 @@ A minimalist and efficient `.vimrc` designed for Competitive Programming and C/C
 | `Ctrl + C` | Comment/Uncomment the current line |
 | `jk` | Escape Insert Mode |
 
-## 🛠️ Installation
+## Installation
 1. Clone the repository.
 2. Move the file to your home directory:
    ```bash
